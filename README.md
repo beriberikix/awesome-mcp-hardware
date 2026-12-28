@@ -19,6 +19,7 @@ Awesome list of MCP servers & clients for interacting with hardware and the phys
 - [clangd-graph-rag](https://github.com/2015xli/clangd-graph-rag) - Source code graph RAG (GraphRAG) for C/C++ software.
 - [PocketMCP](https://github.com/axonixtools/PocketMCP) - Turns your Android phone into an MCP server for live data and actions.
 - [sheetsdata-mcp](https://github.com/octoco-ltd/sheetsdata-mcp) - Instant access to electronic component datasheets for AI agents — specs, pinouts, package info, and absolute max ratings extracted from manufacturer PDFs on demand.
+- [IPtorch Patent Search](https://iptorch.com/free-patent-search-connector) - Free hosted Streamable HTTP MCP server (`https://iptorch.com/mcp/open`, no API key) for mechanical hardware prior-art search, full-text patent reading, and patent family lookup across 6.2M+ US (1976+) and EP (Dec 1978+) mechanical patents (CPC B, E, F, G01, and mechanical A/H).
 - [scope-mcp](https://github.com/Netlist-Studio/scope-mcp) - An MCP server for controlling a Keysight/Agilent oscilloscope over Ethernet from Claude Code ([video](https://youtu.be/9oMwjWW3wsg?si=dA5nZt-vqYsQWq16).)
 - [stm32-mcp](https://github.com/shieldyguy/stm32-mcp) - Build, flash, and communicate with STM32 hardware over SWD and serial.
 - [saleae-logic2-mcp](https://github.com/hsoffar/saleae-logic2-mcp) - This project brings Saleae Logic 2 into AI-assisted embedded debugging.
