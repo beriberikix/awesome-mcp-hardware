@@ -26,6 +26,15 @@ Awesome list of MCP servers & clients for interacting with hardware and the phys
 - [opcua-mcp](https://github.com/kukapay/opcua-mcp) - An MCP server that connects to OPC UA-enabled industrial systems, allowing AI agents to monitor, analyze, and control operational data in real time.
 - [mcp-micropython-bridge](https://github.com/SWITCHSCIENCE/mcp-micropython-bridge) - (Japanese) MCP bridge server for MicroPython (ESP32, RP2040, etc.) via USB serial.
 - [OpenSCAD-MCP-Server](https://github.com/jhacksman/OpenSCAD-MCP-Server) - A Model Context Protocol (MCP) server that enables users to generate 3D models from text descriptions or images, with a focus on creating parametric 3D models using multi-view reconstruction and OpenSCAD.
+- [kicad-mcp-server](https://github.com/Seeed-Studio/kicad-mcp-server) - MCP server for analyzing KiCad schematics and PCBs, tracing connections, and running design checks.
+- [kicad-happy](https://github.com/aklofas/kicad-happy) - Agent skills for reviewing KiCad schematics, PCB layouts, and Gerbers.
+- [kicad-pcb-workflow](https://github.com/hminhphi/kicad-pcb-workflow) - Agent skills and scripts for taking a KiCad PCB design from specification to Gerbers using an MCP server.
+- [freecad-mcp](https://github.com/neka-nat/freecad-mcp) - MCP server for creating and editing FreeCAD models, running Python scripts, and performing finite element analyses.
+- [openscad-mcp](https://github.com/RobertCoop/openscad-mcp) - MCP server for designing 3D-printable parts in OpenSCAD, measuring geometry, and checking printability.
+- [text-to-cad](https://github.com/earthtojake/text-to-cad) - Agent plugin for generating 3D CAD models as STEP, GLB, STL, or 3MF files and checking them for manufacturing.
+- [onshape-mcp](https://github.com/hedless/onshape-mcp) - MCP server for creating and exporting Onshape sketches, features, and assemblies through its REST API.
+- [spicebridge](https://github.com/clanker-lover/spicebridge) - MCP server for simulating and verifying circuits with ngspice.
+- [platformio-mcp](https://github.com/jl-codes/platformio-mcp) - MCP server for PlatformIO board discovery, project setup, building, flashing, and monitoring.
 
 ## Clients
 
